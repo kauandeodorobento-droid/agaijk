@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTO|SPEC - Alemães vs Japoneses</title>
+    <style>
+        /* Estilos Básicos / Dark Theme */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #1a1a1a;
+            border-bottom: 2px solid #333;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #e60012;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #ccc;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        /* Hero Split Screen */
+        .hero {
+            display: flex;
+            height: 70vh;
+            width: 100%;
+        }
+
+        .hero-side {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .german {
+            background-color: #0d1b2a;
+            border-right: 2px solid #333;
+        }
+
+        .japanese {
+            background-color: #1b0d0d;
+        }
+
+        .hero-side h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .german h2 { color: #a0b2c6; }
+        .japanese h2 { color: #e60012; }
+
+        .btn {
+            margin-top: 20px;
+            padding: 12px 24px;
+            border: none;
+            background-color: #ffffff;
+            color: #121212;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+
+        /* Seção Tabela */
+        .content {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .content h3 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #1a1a1a;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 1px solid #333;
+        }
+
+        th {
+            background-color: #252525;
+            color: #fff;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #0a0a0a;
+            color: #666;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">AUTO<span>|SPEC</span></div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">🇩🇪 Alemães</a></li>
+                <li><a href="#">🇯🇵 Japoneses</a></li>
+                <li><a href="#">Comparativos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-side german">
+            <h2>Engenharia Alemã 🇩🇪</h2>
+            <p>Precisão, desempenho em alta velocidade e luxo tecnológico.</p>
+            <a href="#" class="btn">Ver Modelos</a>
+        </div>
+        <div class="hero-side japanese">
+            <h2>Tradição Japonesa 🇯🇵</h2>
+            <p>Confiabilidade lendária, leveza e a cultura JDM de alta performance.</p>
+            <a href="#" class="btn">Ver Modelos</a>
+        </div>
+    </section>
+
+    <section class="content">
+        <h3>Comparativo Geral</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Atributo</th>
+                    <th>🇩🇪 Escolas Alemãs</th>
+                    <th>🇯🇵 Escolas Japonesas</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Filosofia</strong></td>
+                    <td>Inovação técnica e alta velocidade (Autobahn).</td>
+                    <td>Eficiência, dinâmica e durabilidade extrema.</td>
+                </tr>
+                <tr>
+                    <td><strong>Marcas Principais</strong></td>
+                    <td>Porsche, BMW, Audi, Mercedes-Benz</td>
+                    <td>Toyota, Nissan, Honda, Subaru, Mazda</td>
+                </tr>
+                <tr>
+                    <td><strong>Lendas do Asfalto</strong></td>
+                    <td>Porsche 911, BMW M3, Audi RS6</td>
+                    <td>Nissan Skyline GT-R, Toyota Supra, Honda NSX</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AUTO|SPEC — Celebrando o melhor da cultura automotiva mundial.</p>
+    </footer>
+
+</body>
+</html>
